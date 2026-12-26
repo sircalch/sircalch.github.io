@@ -285,3 +285,47 @@ a {
 
 .about-photo{float:right;margin:0 0 1rem 1.5rem;border-radius:12px;max-width:40%;height:auto}
 @media(max-width:600px){.about-photo{float:none;margin:0 0 1rem;max-width:100%}}
+
+/* EN/ES switch in the navbar */
+.navbar .lang-switch {
+  order: 3;
+  margin: 0 0.35rem;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid rgba(247, 248, 250, 0.45);
+  border-radius: 6px;
+  color: #F7F8FA;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.6;
+}
+.navbar .lang-switch:hover,
+.navbar .lang-switch:focus-visible { border-color: #F7F8FA; background: rgba(247, 248, 250, 0.12); }
+
+/* Phones: keep the full name visible and stop wide tables from widening the page */
+@media (max-width: 575.98px) {
+  .navbar .navbar-title { font-size: 1rem; }
+  .navbar .navbar-brand-logo { margin-right: 0.35rem; }
+  main table { display: block; width: 100%; overflow-x: auto; }
+  main code { overflow-wrap: anywhere; }
+}
+
+/* Keep the switch next to the search button */
+@media (max-width: 991.98px) {
+  .navbar .lang-switch { margin-left: auto; }
+  .navbar .navbar-container > #quarto-search { margin-left: 0 !important; }
+}
+@media (max-width: 575.98px) {
+  .navbar .navbar-container > .navbar-brand-container { margin-left: 0 !important; margin-right: 0 !important; }
+}
+@media (min-width: 992px) {
+  .navbar .lang-switch { order: 25; }
+  .navbar .navbar-container > #quarto-search { order: 26 !important; }
+}
+@media (max-width: 575.98px) {
+  .navbar .navbar-container > .navbar-brand-container { flex: 1 1 0 !important; min-width: 0 !important; max-width: none !important; }
+}
+/* Narrow phones: the small monogram gives its place to the full name */
+@media (max-width: 420px) {
+  .navbar .navbar-brand-logo { display: none; }
+}
