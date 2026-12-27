@@ -404,3 +404,5 @@ a {
   .about-top > img { width: 200px; aspect-ratio: 1; border-radius: 50%; margin: 0 auto; }
   .about-timeline li { grid-template-columns: 1fr; gap: 0.15rem; }
 }
+
+.sw-item h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
