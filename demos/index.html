@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive demos for health and biomedical engineering | Andrés Monreal Ciencia</title>
+<meta name="description" content="11 3D demos that run in your browser, with real anatomy: heart, lungs, knee, gait, valves, ventilator, IV drip, pulse oximeter, blood pressure, AED and 12-lead ECG. With PubMed-verified references.">
+<meta property="og:title" content="Interactive demos for health and biomedical engineering">
+<meta property="og:description" content="11 3D demos that run in your browser, with real anatomy: heart, lungs, knee, gait, valves, ventilator, IV drip, pulse oximeter, blood pressure, AED and 12-lead ECG. With PubMed-verified references.">
+<meta property="og:image" content="https://sircalch.github.io/es/demos/app/thumbs/og-galeria-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sircalch.github.io/demos/">
+<link rel="alternate" hreflang="es" href="https://sircalch.github.io/es/demos/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../es/demos/app/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../es/demos/app/gallery.css">
+</head>
+<body>
+<a class="skip" href="#demos">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="logo" href="../"><i aria-hidden="true"><b></b><b></b><b></b></i>AM Ciencia</a>
+<nav class="site-nav" aria-label="Main"><a href="../" style="--d:#2dd4bf">Home</a><a href="../es/herramientas/" style="--d:#ffd23f">Tools</a><a href="./" aria-current="page">Demos</a><a href="../collaborate.html" style="--d:#ff5a6e">Contact</a></nav>
+<a class="lang-switch" href="../es/demos/" hreflang="es">Español</a>
+</div></header>
+<main>
+<section class="hero wrap">
+<div class="kicker">Built to learn, free to explore</div>
+<h1><span>Demos</span></h1>
+<p>The human body, medical devices and clinical practice, opened up to explore. Real anatomical models; every demo runs in your browser and opens full screen.</p>
+<a class="lessons" href="../es/herramientas/"><b>LESSONS</b>Simulators and lessons live in Tools <span aria-hidden="true">→</span></a>
+</section>
+<section class="wrap" id="demos">
+<a class="refs-link" href="#instrumentacion">Biomedical instrumentation: how each device measures ↓</a><br><a class="refs-link" href="#referencias">See the references for each demo ↓</a>
+<div class="chips" role="group" aria-label="Filter demos by field"><button class="chip" type="button" data-f="all" aria-pressed="true"><i style="--c:#121225"></i>All <small>11</small></button><button class="chip" type="button" data-f="med" aria-pressed="false"><i style="--c:#ff5a6e"></i>Medicine <small>5</small></button><button class="chip" type="button" data-f="bme" aria-pressed="false"><i style="--c:#3b82f6"></i>Biomedical engineering <small>5</small></button><button class="chip" type="button" data-f="nur" aria-pressed="false"><i style="--c:#2dd4bf"></i>Nursing <small>6</small></button><button class="chip" type="button" data-f="phy" aria-pressed="false"><i style="--c:#ffb020"></i>Physiotherapy <small>2</small></button></div>
+<ul class="grid">
+<li data-cat="nur bme"><a class="card" style="--c:#2dd4bf" href="blood-pressure/"><div class="thumb"><img src="../es/demos/app/thumbs/tensiometro.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"><span class="sticker" aria-hidden="true">NEW</span></div><div class="body"><span class="tag"><i></i>Nursing</span><h2>Taking blood pressure</h2><p>A real arm and an aneroid sphygmomanometer: inflate the cuff, hear the Korotkoff sounds and see how an automatic monitor measures.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="med nur bme"><a class="card" style="--c:#ff5a6e" href="defibrillator/"><div class="thumb"><img src="../es/demos/app/thumbs/desfibrilador.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"><span class="sticker" aria-hidden="true">NEW</span></div><div class="body"><span class="tag"><i></i>Medicine</span><h2>The defibrillator (AED)</h2><p>An AED on a patient rebuilt with real skin, ribs and heart: pads, rhythm analysis, shock and high-quality CPR.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="bme med nur"><a class="card" style="--c:#3b82f6" href="ecg-12-lead/"><div class="thumb"><img src="../es/demos/app/thumbs/ecg.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"><span class="sticker" aria-hidden="true">NEW</span></div><div class="body"><span class="tag"><i></i>Biomedical engineering</span><h2>The 12-lead ECG</h2><p>Place the 10 electrodes on a real chest and see how the heart's electrical vector looks different from each lead.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="med"><a class="card" style="--c:#ff5a6e" href="heart/"><div class="thumb"><img src="../es/demos/app/thumbs/corazon.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"></div><div class="body"><span class="tag"><i></i>Medicine</span><h2>The electric heart</h2><p>A real human heart rebuilt from medical images. Follow the impulse from the sinus node to the Purkinje fibres, synced to an ECG.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="bme nur"><a class="card" style="--c:#3b82f6" href="pulse-oximeter/"><div class="thumb"><img src="../es/demos/app/thumbs/pulsioximetro.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"></div><div class="body"><span class="tag"><i></i>Biomedical engineering</span><h2>The light that measures oxygen</h2><p>A pulse oximeter opened up in 3D: red and infrared light cross the finger and the device works out saturation. Includes a quiz.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="nur"><a class="card" style="--c:#2dd4bf" href="iv-drip/"><div class="thumb"><img src="../es/demos/app/thumbs/goteo.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"></div><div class="body"><span class="tag"><i></i>Nursing</span><h2>Drop by drop</h2><p>An IV set: roll the clamp, count drops for 15 seconds and solve mL/h and drops-per-minute orders.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="med"><a class="card" style="--c:#ff5a6e" href="lungs/"><div class="thumb"><img src="../es/demos/app/thumbs/pulmones.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"></div><div class="body"><span class="tag"><i></i>Medicine</span><h2>How you breathe</h2><p>Real lungs, ribs and diaphragm. Breathe in, watch pressure and compliance, zoom into the alveoli and try a ventilator.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="phy"><a class="card" style="--c:#ffb020" href="knee/"><div class="thumb"><img src="../es/demos/app/thumbs/rodilla.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"></div><div class="body"><span class="tag"><i></i>Physiotherapy</span><h2>The knee as a lever</h2><p>Real bones and quadriceps in a squat: watch kneecap forces grow with every degree of bend.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="med"><a class="card" style="--c:#ff5a6e" href="heart-valves/"><div class="thumb"><img src="../es/demos/app/thumbs/valvulas.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"></div><div class="body"><span class="tag"><i></i>Medicine</span><h2>Heart valves and sounds</h2><p>Real valves that open and close with each beat, S1 and S2, auscultation areas on real skin, and murmurs.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="phy"><a class="card" style="--c:#ffb020" href="gait/"><div class="thumb"><img src="../es/demos/app/thumbs/marcha.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"></div><div class="body"><span class="tag"><i></i>Physiotherapy</span><h2>Gait, step by step</h2><p>A real leg walks: the eight gait phases, hip, knee and ankle angles and the muscles at work.</p><span class="go">Open demo →</span></div></a></li>
+<li data-cat="bme nur"><a class="card" style="--c:#3b82f6" href="ventilator/"><div class="thumb"><img src="../es/demos/app/thumbs/ventilador.jpg" alt="" width="800" height="449" loading="lazy" decoding="async"></div><div class="body"><span class="tag"><i></i>Biomedical engineering</span><h2>Inside the ventilator</h2><p>Real intubated lungs and a ventilator with pressure, flow and volume curves: modes, PEEP, plateau pressure and alarms.</p><span class="go">Open demo →</span></div></a></li>
+</ul>
+</section>
+<section class="instr-sec wrap" id="instrumentacion" aria-labelledby="instr-h">
+<h2 id="instr-h">Biomedical instrumentation</h2>
+<p class="lede">Every medical device follows the same chain: a quantity in the body, a sensor that turns it into an electrical signal, conditioning and a reading. Knowing where each step fails is half of using it well.</p>
+<ul class="instr">
+<li><h3>Electrocardiograph</h3><dl><dt>What it measures</dt><dd>Heart potentials on the skin, around 1 mV.</dd><dt>Sensor</dt><dd>Silver/silver chloride electrodes.</dd><dt>Signal</dt><dd>Instrumentation amplifier with high common-mode rejection; diagnostic bandwidth of 0.05 to 150 Hz.</dd><dt>What distorts it</dt><dd>Swapped leads, movement, poor contact and mains interference.</dd></dl><p class="src"><b>Sources:</b> <a href="https://doi.org/10.1161/CIRCULATIONAHA.106.180200" target="_blank" rel="noopener">Kligfield 2007, Circulation</a> · <a href="https://doi.org/10.1088/0967-3334/34/9/r47" target="_blank" rel="noopener">Meziane 2013, Physiol Meas</a> · <a href="https://doi.org/10.1093/europace/eum198" target="_blank" rel="noopener">Batchvarov 2007, Europace</a></p><a href="ecg-12-lead/">Open demo →</a></li>
+<li><h3>Pulse oximeter</h3><dl><dt>What it measures</dt><dd>Arterial oxygen saturation and pulse rate.</dd><dt>Sensor</dt><dd>Two LEDs (red, 660 nm; infrared, 940 nm) and a photodiode.</dd><dt>Signal</dt><dd>Separates the pulsing part from the steady part and maps the ratio R to SpO₂ with a calibration curve.</dd><dt>What distorts it</dt><dd>Movement, poor perfusion, dark nail polish, dark skin, ambient light and carbon monoxide.</dd></dl><p class="src"><b>Sources:</b> <a href="https://doi.org/10.1186/s13054-015-0984-8" target="_blank" rel="noopener">Jubran 2015, Crit Care</a> · <a href="https://doi.org/10.1056/NEJMc2029240" target="_blank" rel="noopener">Sjoding 2020, N Engl J Med</a></p><a href="pulse-oximeter/">Open demo →</a></li>
+<li><h3>Blood pressure monitor</h3><dl><dt>What it measures</dt><dd>Cuff pressure and its small oscillations.</dd><dt>Sensor</dt><dd>A pressure sensor connected to the cuff.</dd><dt>Signal</dt><dd>Filters out the oscillations; their peak marks mean pressure and an algorithm estimates systolic and diastolic; each maker uses its own.</dd><dt>What distorts it</dt><dd>Wrong cuff size, movement, talking and arrhythmias.</dd></dl><p class="src"><b>Sources:</b> <a href="https://doi.org/10.1097/MBP.0b013e32835026b0" target="_blank" rel="noopener">Amoore 2012, Blood Press Monit</a> · <a href="https://doi.org/10.1161/HYP.0000000000000087" target="_blank" rel="noopener">Muntner 2019, Hypertension</a> · <a href="https://doi.org/10.1097/HJH.0000000000002201" target="_blank" rel="noopener">Stergiou 2019, J Hypertens</a></p><a href="blood-pressure/">Open demo →</a></li>
+<li><h3>Mechanical ventilator</h3><dl><dt>What it measures</dt><dd>Gas pressure and flow in the airway.</dd><dt>Sensor</dt><dd>Pressure transducers and a flow sensor (pneumotachograph, orifice, hot-wire or ultrasonic).</dd><dt>Signal</dt><dd>Integrates flow to get volume and drives the valves in closed loop.</dd><dt>What distorts it</dt><dd>Leaks, condensation, secretions and an uncalibrated sensor.</dd></dl><p class="src"><b>Sources:</b> <a href="https://doi.org/10.1016/j.medengphy.2015.01.010" target="_blank" rel="noopener">Schena 2015, Med Eng Phys</a> · <a href="https://doi.org/10.4187/respcare.03410" target="_blank" rel="noopener">Hess 2014, Respir Care</a></p><a href="ventilator/">Open demo →</a></li>
+<li><h3>Defibrillator (AED)</h3><dl><dt>What it measures</dt><dd>The heart rhythm, before delivering energy.</dd><dt>Sensor</dt><dd>The same pads record the ECG and deliver the shock.</dd><dt>Signal</dt><dd>An algorithm decides whether the rhythm is shockable; a capacitor delivers a biphasic pulse.</dd><dt>What distorts it</dt><dd>Pads badly stuck or placed, and movement during analysis.</dd></dl><p class="src"><b>Sources:</b> <a href="https://doi.org/10.1016/j.resuscitation.2021.02.010" target="_blank" rel="noopener">Soar 2021, Resuscitation</a> · <a href="https://doi.org/10.1016/j.resplu.2025.100873" target="_blank" rel="noopener">Menant 2025, Resusc Plus</a></p><a href="defibrillator/">Open demo →</a></li>
+<li><h3>IV drip</h3><dl><dt>What it measures</dt><dd>Flow of solution going into the vein.</dd><dt>Sensor</dt><dd>The drip chamber and your eyes; in pumps and controllers, an optical drop sensor.</dd><dt>Signal</dt><dd>Drops per minute ÷ drops per mL = mL per minute.</dd><dt>What distorts it</dt><dd>Bag height, catheter size, fluid viscosity, patient position and counting for too short.</dd></dl><p class="src"><b>Sources:</b> <a href="https://doi.org/10.1177/20420986231188602" target="_blank" rel="noopener">Atanda 2023, Ther Adv Drug Saf</a> · <a href="https://doi.org/10.1213/ANE.0b013e31827bc235" target="_blank" rel="noopener">Pierce 2013, Anesth Analg</a></p><a href="iv-drip/">Open demo →</a></li>
+</ul>
+</section>
+<section class="refs-sec" id="referencias" aria-labelledby="refs-h">
+<h2 id="refs-h">References</h2>
+<p class="lede">Each demo is grounded in clinical guidelines, classic papers and reviews. Every reference is verified in PubMed, with its DOI.</p>
+<div class="refs-list"></div>
+</section>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="cols">
+<div><h3>Explore</h3><ul><li><a href="../">Home</a></li><li><a href="../es/herramientas/">Tools</a></li><li><a href="./">Demos</a></li><li><a href="../collaborate.html">Contact</a></li></ul></div>
+<div><h3>Credits</h3><ul class="note"><li>Anatomical models: BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 JP</li><li>3D engine: Three.js (MIT)</li><li>Typefaces: Unbounded and Manrope (SIL OFL)</li></ul></div>
+<div><h3>About these demos</h3><p class="note">Educational material for students and the public in biomedical engineering, medicine, nursing and physiotherapy. Not medical advice and no substitute for institutional protocols.</p></div>
+</div>
+<div class="legal"><span>© 2026 Andrés Monreal Ciencia</span><a href="../es/demos/">Español</a></div>
+</div></footer>
+<script>
+(function(){var cs=[].slice.call(document.querySelectorAll('.chip')),items=[].slice.call(document.querySelectorAll('.grid > li'));
+cs.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;cs.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});items.forEach(function(li){li.hidden=!(f==='all'||li.dataset.cat.split(' ').indexOf(f)>=0)});history.replaceState(null,'',f==='all'?location.pathname:'#'+f)})});
+var h=location.hash.slice(1);var m=cs.filter(function(b){return b.dataset.f===h})[0];if(m)m.click();})();
+</script>
+<script type="module">
+import { refsFor } from '../es/demos/app/refs.js';
+const box = document.querySelector('.refs-list'), en = document.documentElement.lang.startsWith('en'); const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+for (const a of document.querySelectorAll('.grid .card')) { const slug = a.getAttribute('href').replace(/\/$/, ''), refs = refsFor(slug).filter((r) => r.pmid !== '18835852'); if (!refs.length) continue;
+  const d = document.createElement('details'); d.innerHTML = `<summary><span>${esc(a.querySelector('h2').textContent)}</span><small>${refs.length}</small></summary><ol>${refs.map((r) => `<li><b>${esc(en ? r.en : r.es)}</b><a href="https://doi.org/${esc(r.doi)}" target="_blank" rel="noopener">${esc(r.t)}</a><span>${esc(r.a)} <i>${esc(r.j)}</i>. ${r.y};${esc(r.v)}. · <a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid)}/" target="_blank" rel="noopener">PubMed</a>${r.oa ? (en ? ' · free full text' : ' · texto completo gratis') : ''}</span></li>`).join('')}</ol>`; box.appendChild(d); }
+const bp = refsFor('corazon').find((r) => r.pmid === '18835852'); if (bp) { const p = document.createElement('p'); p.className = 'refs-bp'; p.innerHTML = `${en ? '3D anatomy in every demo' : 'Anatomía 3D de todas las demos'}: ${esc(bp.a)} <a href="https://doi.org/${esc(bp.doi)}" target="_blank" rel="noopener">${esc(bp.t)}</a> <i>${esc(bp.j)}</i>. ${bp.y};${esc(bp.v)}.`; box.appendChild(p); }
+</script>
+</body>
+</html>

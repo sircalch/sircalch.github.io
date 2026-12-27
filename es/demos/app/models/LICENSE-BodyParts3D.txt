@@ -1,0 +1,46 @@
+Modelos anatómicos / Anatomical models
+=======================================
+
+Formato: <nombre>.json + <nombre>.mo.bin (mallas codificadas con meshoptimizer, MIT, y comprimidas con gzip).
+
+Los archivos heart.*, thorax.*, knee.* y finger.* de esta carpeta son versiones
+simplificadas (menos triángulos, posiciones cuantizadas a 16 bits) de modelos de:
+
+  BodyParts3D, © The Database Center for Life Science
+  licensed under Creative Commons Attribution-Share Alike 2.1 Japan
+  https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+
+Fuente usada (versión 3.0 / 20110915, STL):
+  https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+
+Cita: Mitsuhashi N, Fujieda K, Tamura T, Kawamoto S, Takagi T, Okubo K.
+BodyParts3D: 3D structure database for anatomical concepts.
+Nucleic Acids Res. 2009;37(Database issue):D782-5. https://doi.org/10.1093/nar/gkn613
+
+Estos archivos derivados se distribuyen bajo la misma licencia CC BY-SA 2.1 JP.
+These derived files are distributed under the same CC BY-SA 2.1 JP licence.
+
+Partes FMA incluidas / FMA parts included:
+- heart: 7274 (wall of heart), 3736, 3768, 3784 (aorta), 3802, 3818, 3840, 3862, 3895, 4685 (coronary arteries),
+  4706, 4707, 4713, 71567, 76751 (cardiac veins), 4720 (SVC), 10951 (IVC), 66326 (pulmonary artery),
+  66643 (pulmonary veins), 7234, 7235, 7246 (valves)
+- thorax: 7333, 7383, 7337, 7370, 7371 (lung lobes), 7394 (trachea), 7409 (bronchus), 13295 (diaphragm),
+  ribs 1-12 left and right, thoracic vertebrae T1-T12, 7487 (body of sternum), 7274 (heart)
+- knee: 24474 (right femur), 24477 (right tibia), 24480 (right fibula), 24486 (right patella),
+  38928, 38930, 38932, 38934 (right quadriceps), 22544 (right tibialis anterior),
+  right foot bones (talus, calcaneus, cuneiforms, cuboid, metatarsals, toe phalanges), 22358, 22448, 45888, 45891 (hamstrings),
+  45957, 45960, 22558 (gastrocnemius, soleus), 22354, 43883 (sartorius, gracilis), 22552, 65018 (fibularis longus, tibialis posterior)
+- finger: 24451, 24455, 24460 (phalanges of right index finger)
+- costal: 7875, 7886, 7913, 7976, 8070, 8194, 8248 (right costal cartilages 1-7), 8005, 8031, 8058, 8167,
+  8112, 8221, 8275 (left costal cartilages 1-7), 7486 (manubrium of sternum), 7488 (xiphoid process)
+- pvessels: 66326 (pulmonary artery tree), 66643 (pulmonary veins)
+- legskin: 7163 (skin), cropped to the right thigh and leg
+- valves: 7234 (tricuspid valve), 7235 (mitral valve), 7246 (pulmonary valve)
+- chest: 7163 (skin), cropped to the anterior chest
+- pelvis: 16586 (right hip bone), 16202 (sacrum), 22328 (right gluteus maximus), 22330 (right gluteus medius)
+- upperbody: 7163 (skin), cropped to head, neck and chest
+- arm: 7163 (skin), cropped to the right forearm and hand
+- bparm: 7163 (skin, cropped to the right arm), 23130 (right humerus), 23464 (right radius), 23467 (right ulna),
+  right carpal bones, metacarpals and finger phalanges, 37684, 37686 (right biceps), 37668 (right brachialis),
+  37695, 37697, 37699 (right triceps), 38486 (right brachioradialis)
+- body: 7163 (skin), cropped below the hips (head, trunk, arms and hands)
