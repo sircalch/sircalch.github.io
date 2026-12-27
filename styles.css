@@ -387,3 +387,20 @@ a {
 .sw-note { font-size: 0.85rem; color: #6b7785; margin-top: 1.25rem; }
 .sw-registry { margin-top: 2rem; }
 .sw-registry > summary { cursor: pointer; font-weight: 600; padding: 0.75rem 0; }
+
+/* ---- About page ---- */
+.about-top { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 2rem; align-items: center; margin-bottom: 2.5rem; }
+.about-top > img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%; border-radius: 16px; box-shadow: 0 14px 32px rgba(11, 31, 51, 0.16); }
+.about-lead { font-size: 1.3rem; line-height: 1.45; color: #0B1F33; }
+.about-timeline { list-style: none; margin: 0 0 2.5rem; padding: 0; }
+.about-timeline li { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1rem; padding: 0.8rem 0 0.8rem 1.25rem; border-left: 2px solid #167D83; position: relative; }
+.about-timeline li::before { content: ""; position: absolute; left: -7px; top: 1.25rem; width: 12px; height: 12px; border-radius: 50%; background: #167D83; }
+.about-when { color: #167D83; font-weight: 600; font-size: 0.9rem; }
+.about-timeline div span { color: #53606e; }
+.about-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; padding: 0; margin-bottom: 1.5rem; }
+.about-chips li { background: #e8f1f2; border-radius: 999px; padding: 0.35rem 0.9rem; font-size: 0.93rem; }
+@media (max-width: 767.98px) {
+  .about-top { grid-template-columns: 1fr; gap: 1.25rem; }
+  .about-top > img { width: 200px; aspect-ratio: 1; border-radius: 50%; margin: 0 auto; }
+  .about-timeline li { grid-template-columns: 1fr; gap: 0.15rem; }
+}
