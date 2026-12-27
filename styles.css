@@ -418,3 +418,17 @@ a {
 .pub-card summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; color: #126a6f; }
 .pub-card pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.8rem; background: #f4f6f8; border-radius: 8px; padding: 0.8rem; }
 .pub-copy { border: 1px solid #167D83; background: #fff; color: #126a6f; border-radius: 6px; font-size: 0.82rem; padding: 0.2rem 0.7rem; margin: 0.5rem 0; }
+
+/* ---- CV download and printing ---- */
+.cv-download { margin: 0 0 1.5rem; }
+@media print {
+  #quarto-header, #quarto-margin-sidebar, footer.footer, .cv-download, .lang-switch { display: none !important; }
+  body { padding-top: 0 !important; font-size: 10.5pt; background: #fff; }
+  #quarto-content, main.content { display: block !important; margin: 0 !important; padding: 0 !important; width: 100% !important; max-width: none !important; }
+  h1.title { font-size: 20pt; }
+  h2 { font-size: 13pt; break-after: avoid; }
+  table { font-size: 9pt; }
+  tr { break-inside: avoid; }
+}
+.cv-contact { color: #53606e; font-size: 0.95rem; margin-bottom: 0.75rem; }
+@media print { main.content section:last-of-type > p:last-child:has(a) { display: none; } }
