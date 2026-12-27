@@ -128,17 +128,17 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Scientific Software – Andrés Monreal">
 <meta property="og:description" content="Open scientific software by Andrés Monreal Hernández.">
-<meta property="og:image" content="https://sircalch.github.io/assets/brand/AM-social-card.png">
+<meta property="og:image" content="https://sircalch.github.io/assets/home/ostrin.png">
 <meta property="og:site_name" content="Andrés Monreal">
-<meta property="og:image:alt" content="AM monogram — Andrés Monreal">
-<meta property="og:image:height" content="630">
-<meta property="og:image:width" content="1200">
+<meta property="og:image:alt" content="Ostrin">
+<meta property="og:image:height" content="256">
+<meta property="og:image:width" content="256">
 <meta name="twitter:title" content="Scientific Software – Andrés Monreal">
 <meta name="twitter:description" content="Open scientific software by Andrés Monreal Hernández.">
-<meta name="twitter:image" content="https://sircalch.github.io/assets/brand/AM-social-card.png">
-<meta name="twitter:image:alt" content="AM monogram — Andrés Monreal">
-<meta name="twitter:image-height" content="630">
-<meta name="twitter:image-width" content="1200">
+<meta name="twitter:image" content="https://sircalch.github.io/assets/home/ostrin.png">
+<meta name="twitter:image:alt" content="Ostrin">
+<meta name="twitter:image-height" content="256">
+<meta name="twitter:image-width" content="256">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -268,9 +268,8 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#a-shared-theme-quality-control-and-reproducibility" id="toc-a-shared-theme-quality-control-and-reproducibility" class="nav-link active" data-scroll-target="#a-shared-theme-quality-control-and-reproducibility">A shared theme: quality control and reproducibility</a></li>
-  <li><a href="#public-software-list" id="toc-public-software-list" class="nav-link" data-scroll-target="#public-software-list">Public software list</a></li>
-  <li><a href="#what-each-project-includes" id="toc-what-each-project-includes" class="nav-link" data-scroll-target="#what-each-project-includes">What each project includes</a></li>
+  <li><a href="#main-projects" id="toc-main-projects" class="nav-link active" data-scroll-target="#main-projects">Main projects</a></li>
+  <li><a href="#quality-control" id="toc-quality-control" class="nav-link" data-scroll-target="#quality-control">Quality control for computational results</a></li>
   </ul>
 </nav>
     </div>
@@ -301,215 +300,123 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>The software portfolio brings together Ostrin, claimtestR, AdsorpQC, QMCert, DockCert and MDCheck. Each project keeps its own release history, documentation and citation path.</p>
-<!-- Generated registry view. Do not edit manually. -->
-<div class="grid software-registry-grid">
-<article class="card" data-software-id="ostrin">
-<h3 class="anchored">
-<a href="projects/ostrin/">Ostrin</a>
-</h3>
-<p>
-Experimental scientific-computing language with a public Rust implementation.
-</p>
-<p>
-<strong>Status:</strong> experimental<br>Release: <code>v0.3.0</code> · Development: <code>main</code>
-</p>
-<p class="card-links">
-<a href="projects/ostrin/">Details</a> · <a href="https://github.com/sircalch/Ostrin">GitHub</a>
-</p>
+<section id="main-projects" class="level2">
+<h2 class="anchored" data-anchor-id="main-projects">Main projects</h2>
+<p class="sw-intro">Open-source tools for scientific computing, measurement and teaching. Each project keeps its own releases, documentation and citation.</p>
+<div class="home-grid">
+<article class="home-card">
+<div class="home-card__media home-card__media--logo"><img src="./assets/home/ostrin.png" alt="Ostrin" loading="lazy"></div>
+<div class="home-card__body">
+<h3 class="anchored">Ostrin <span class="sw-version">v0.3.0</span></h3>
+<p>Experimental programming language with physical units as types, written in Rust.</p>
+<a class="home-card__link" href="projects/ostrin/" aria-label="Meet Ostrin: Ostrin">Meet Ostrin →</a>
+
+</div>
 </article>
-<article class="card" data-software-id="claimtestR">
-<h3 class="anchored">
-<a href="software/claimtestr/">claimtestR</a>
-</h3>
-<p>
-R package for executable, inspectable statistical claims.
-</p>
-<p>
-<strong>Status:</strong> public; archive and current release differ<br>Release: <code>v0.1.2</code> · Archive: <code>v0.1.1</code>
-</p>
-<p class="card-links">
-<a href="software/claimtestr/">Details</a> · <a href="https://zenodo.org/records/21962719">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.21962719">DOI</a>
-</p>
+<article class="home-card">
+<div class="home-card__media home-card__media--figure"><img src="./assets/home/particert.png" alt="PartiCert" loading="lazy"></div>
+<div class="home-card__body">
+<h3 class="anchored">PartiCert <span class="sw-version">v0.12.0</span></h3>
+<p>Nanoparticle sizing from SEM/TEM images with an uncertainty budget and a reproducible certificate.</p>
+<a class="home-card__link" href="https://github.com/sircalch/particert" aria-label="View the project: PartiCert">View the project →</a>
+
+</div>
 </article>
-<article class="card" data-software-id="adsorpqc">
-<h3 class="anchored">
-<a href="software/adsorpqc/">AdsorpQC</a>
-</h3>
-<p>
-Public Python package for quality control of adsorption workflows.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.2.3</code>
-</p>
-<p class="card-links">
-<a href="software/adsorpqc/">Details</a> · <a href="https://github.com/sircalch/adsorpqc">GitHub</a> · <a href="https://pypi.org/project/adsorpqc/">PyPI</a> · <a href="https://zenodo.org/records/25253104">Zenodo</a> · <a href="https://zenodo.org/records/25253104">DOI</a>
-</p>
+<article class="home-card">
+<div class="home-card__media home-card__media--logo"><img src="./assets/home/averyn.png" alt="Averyn Lattice" loading="lazy"></div>
+<div class="home-card__body">
+<h3 class="anchored">Averyn Lattice <span class="sw-version">v0.1</span></h3>
+<p>Desktop app to view, edit and convert atomic structures on your own computer. Beta.</p>
+<a class="home-card__link" href="https://sircalch.github.io/averyn-lattice-public/" aria-label="Explore Lattice: Averyn Lattice">Explore Lattice →</a>
+
+</div>
 </article>
-<article class="card" data-software-id="qmcert">
-<h3 class="anchored">
-<a href="software/qmcert/">QMCert</a>
-</h3>
-<p>
-Public Python package for quality control and reproducibility assessment.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.3.2</code>
-</p>
-<p class="card-links">
-<a href="software/qmcert/">Details</a> · <a href="https://github.com/sircalch/qmcert">GitHub</a> · <a href="https://pypi.org/project/qmcert/">PyPI</a> · <a href="https://zenodo.org/records/24407716">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.24407716">DOI</a>
-</p>
-</article>
-<article class="card" data-software-id="dockcert">
-<h3 class="anchored">
-<a href="software/dockcert/">DockCert</a>
-</h3>
-<p>
-Public Python package for docking validation and reproducibility assessment.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.2.3</code>
-</p>
-<p class="card-links">
-<a href="software/dockcert/">Details</a> · <a href="https://github.com/sircalch/dockcert">GitHub</a> · <a href="https://pypi.org/project/dockcert/">PyPI</a> · <a href="https://zenodo.org/records/25541043">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.25541043">DOI</a>
-</p>
-</article>
-<article class="card" data-software-id="mdcheck">
-<h3 class="anchored">
-<a href="software/mdcheck/">MDCheck</a>
-</h3>
-<p>
-Public Python package for molecular-dynamics convergence and reproducibility checks.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.2.2</code>
-</p>
-<p class="card-links">
-<a href="software/mdcheck/">Details</a> · <a href="https://github.com/sircalch/mdcheck">GitHub</a> · <a href="https://pypi.org/project/mdcheck/">PyPI</a> · <a href="https://zenodo.org/records/24407714">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.24407714">DOI</a>
-</p>
-</article>
-<article class="card" data-software-id="alphacert">
-<h3 class="anchored">
-<a href="software/alphacert/">AlphaCert</a>
-</h3>
-<p>
-Public Python package for quality control and certification of predicted protein structures.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.1.2</code>
-</p>
-<p class="card-links">
-<a href="software/alphacert/">Details</a> · <a href="https://github.com/sircalch/alphacert">GitHub</a> · <a href="https://pypi.org/project/alphacert/">PyPI</a> · <a href="https://zenodo.org/records/24407718">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.24407718">DOI</a>
-</p>
-</article>
-<article class="card" data-software-id="catcert">
-<h3 class="anchored">
-<a href="software/catcert/">CatCert</a>
-</h3>
-<p>
-Public Python package for quality control of heterogeneous-catalysis DFT surface slabs.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.2.2</code>
-</p>
-<p class="card-links">
-<a href="software/catcert/">Details</a> · <a href="https://github.com/sircalch/catcert">GitHub</a> · <a href="https://pypi.org/project/catcert/">PyPI</a> · <a href="https://zenodo.org/records/24407720">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.24407720">DOI</a>
-</p>
-</article>
-<article class="card" data-software-id="fepcert">
-<h3 class="anchored">
-<a href="software/fepcert/">FEPCert</a>
-</h3>
-<p>
-Public Python package for quality control of alchemical free-energy calculations.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.2.2</code>
-</p>
-<p class="card-links">
-<a href="software/fepcert/">Details</a> · <a href="https://github.com/sircalch/fepcert">GitHub</a> · <a href="https://pypi.org/project/fepcert/">PyPI</a> · <a href="https://zenodo.org/records/24407724">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.24407724">DOI</a>
-</p>
-</article>
-<article class="card" data-software-id="nebcert">
-<h3 class="anchored">
-<a href="software/nebcert/">NEBCert</a>
-</h3>
-<p>
-Public Python package for quality checks of NEB reaction paths and transition states.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.2.2</code>
-</p>
-<p class="card-links">
-<a href="software/nebcert/">Details</a> · <a href="https://github.com/sircalch/nebcert">GitHub</a> · <a href="https://pypi.org/project/nebcert/">PyPI</a> · <a href="https://zenodo.org/records/24407728">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.24407728">DOI</a>
-</p>
-</article>
-<article class="card" data-software-id="qsarcert">
-<h3 class="anchored">
-<a href="software/qsarcert/">QSARCert</a>
-</h3>
-<p>
-Public Python package for validation of QSAR and molecular machine-learning models.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.2.2</code>
-</p>
-<p class="card-links">
-<a href="software/qsarcert/">Details</a> · <a href="https://github.com/sircalch/qsarcert">GitHub</a> · <a href="https://pypi.org/project/qsarcert/">PyPI</a> · <a href="https://zenodo.org/records/24407730">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.24407730">DOI</a>
-</p>
-</article>
-<article class="card" data-software-id="speccert">
-<h3 class="anchored">
-<a href="software/speccert/">SpecCert</a>
-</h3>
-<p>
-Public Python package for checks of computed UV-Vis and IR spectra and d-band moments.
-</p>
-<p>
-<strong>Status:</strong> public package with versioned Zenodo archive; independent validation not claimed<br>Release: <code>v1.2.2</code>
-</p>
-<p class="card-links">
-<a href="software/speccert/">Details</a> · <a href="https://github.com/sircalch/speccert">GitHub</a> · <a href="https://pypi.org/project/speccert/">PyPI</a> · <a href="https://zenodo.org/records/24407732">Zenodo</a> · <a href="https://doi.org/10.5281/zenodo.24407732">DOI</a>
-</p>
+<article class="home-card">
+<div class="home-card__media home-card__media--photo"><img src="./assets/home/demos-corazon.jpg" alt="3D health demos" loading="lazy"></div>
+<div class="home-card__body">
+<h3 class="anchored">3D health demos</h3>
+<p>Interactive anatomy and medical equipment in the browser, for teaching.</p>
+<a class="home-card__link" href="https://sircalch.github.io/salud-ib/demos/" aria-label="Open the demos: 3D health demos">Open the demos →</a>
+<p class="home-credit">Anatomy: BodyParts3D, © DBCLS, CC BY-SA 2.1 JP</p>
+</div>
 </article>
 </div>
-<section id="a-shared-theme-quality-control-and-reproducibility" class="level2">
-<h2 class="anchored" data-anchor-id="a-shared-theme-quality-control-and-reproducibility">A shared theme: quality control and reproducibility</h2>
-<p>Eleven of these projects (DockCert, AdsorpQC, MDCheck, QMCert, AlphaCert, CatCert, FEPCert, NEBCert, QSARCert, SpecCert and claimtestR) address the same question from different angles: how can a computational result be checked, documented and repeated? See the <a href="./software/quality-control/index.html">overview of the family</a>.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Project</th>
-<th>What it helps check</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><a href="./software/dockcert/index.html">DockCert</a></td>
-<td>Statistical validation and reproducibility assessment in molecular docking</td>
-</tr>
-<tr class="even">
-<td><a href="./software/mdcheck/index.html">MDCheck</a></td>
-<td>Convergence and statistical inefficiency in molecular-dynamics simulations</td>
-</tr>
-<tr class="odd">
-<td><a href="./software/adsorpqc/index.html">AdsorpQC</a></td>
-<td>Quality control for adsorption simulations and gas-isotherm workflows</td>
-</tr>
-<tr class="even">
-<td><a href="./software/qmcert/index.html">QMCert</a></td>
-<td>Quality control and reproducibility assessment for quantum-chemistry workflows</td>
-</tr>
-<tr class="odd">
-<td><a href="./software/claimtestr/index.html">claimtestR</a></td>
-<td>Statistical claims written as executable, inspectable assertions (R)</td>
-</tr>
-</tbody>
-</table>
-<p>They are open-source (MIT), each with its own repository, release history, <code>CITATION.cff</code> and Zenodo archive. This grouping describes the tools’ purpose; it does not claim independent validation or peer-reviewed evaluation of the software.</p>
 </section>
-<section id="public-software-list" class="level2">
-<h2 class="anchored" data-anchor-id="public-software-list">Public software list</h2>
+<section id="quality-control" class="level2">
+<h2 class="anchored" data-anchor-id="quality-control">Quality control for computational results</h2>
+<p>Small packages that answer one question: can this result be checked, documented and repeated? <a href="software/quality-control/">How the family fits together →</a></p>
+<h3 class="sw-group anchored">Molecular simulation and quantum chemistry</h3>
+<div class="sw-grid">
+<article class="sw-item">
+<h4 class="anchored">MDCheck <span class="sw-version">v1.2.2</span></h4>
+<p>Convergence and statistical inefficiency in molecular dynamics.</p>
+<p class="sw-links"><a href="software/mdcheck/" aria-label="Details: MDCheck">Details</a> · <a href="https://github.com/sircalch/mdcheck" aria-label="GitHub: MDCheck">GitHub</a> · <a href="https://zenodo.org/records/24407714" aria-label="Zenodo: MDCheck">Zenodo</a></p>
+</article>
+<article class="sw-item">
+<h4 class="anchored">FEPCert <span class="sw-version">v1.2.2</span></h4>
+<p>Quality control of alchemical free-energy calculations.</p>
+<p class="sw-links"><a href="software/fepcert/" aria-label="Details: FEPCert">Details</a> · <a href="https://github.com/sircalch/fepcert" aria-label="GitHub: FEPCert">GitHub</a> · <a href="https://zenodo.org/records/24407724" aria-label="Zenodo: FEPCert">Zenodo</a></p>
+</article>
+<article class="sw-item">
+<h4 class="anchored">QMCert <span class="sw-version">v1.3.2</span></h4>
+<p>Stationary points, thermochemistry and reproducibility in quantum chemistry.</p>
+<p class="sw-links"><a href="software/qmcert/" aria-label="Details: QMCert">Details</a> · <a href="https://github.com/sircalch/qmcert" aria-label="GitHub: QMCert">GitHub</a> · <a href="https://zenodo.org/records/24407716" aria-label="Zenodo: QMCert">Zenodo</a></p>
+</article>
+<article class="sw-item">
+<h4 class="anchored">NEBCert <span class="sw-version">v1.2.2</span></h4>
+<p>Checks of NEB reaction paths and transition states.</p>
+<p class="sw-links"><a href="software/nebcert/" aria-label="Details: NEBCert">Details</a> · <a href="https://github.com/sircalch/nebcert" aria-label="GitHub: NEBCert">GitHub</a> · <a href="https://zenodo.org/records/24407728" aria-label="Zenodo: NEBCert">Zenodo</a></p>
+</article>
+<article class="sw-item">
+<h4 class="anchored">SpecCert <span class="sw-version">v1.2.2</span></h4>
+<p>Checks of computed UV-Vis and IR spectra and d-band moments.</p>
+<p class="sw-links"><a href="software/speccert/" aria-label="Details: SpecCert">Details</a> · <a href="https://github.com/sircalch/speccert" aria-label="GitHub: SpecCert">GitHub</a> · <a href="https://zenodo.org/records/24407732" aria-label="Zenodo: SpecCert">Zenodo</a></p>
+</article>
+</div>
+<h3 class="sw-group anchored">Materials and adsorption</h3>
+<div class="sw-grid">
+<article class="sw-item">
+<h4 class="anchored">AdsorpQC <span class="sw-version">v1.2.3</span></h4>
+<p>Adsorption simulations and gas isotherms.</p>
+<p class="sw-links"><a href="software/adsorpqc/" aria-label="Details: AdsorpQC">Details</a> · <a href="https://github.com/sircalch/adsorpqc" aria-label="GitHub: AdsorpQC">GitHub</a> · <a href="https://zenodo.org/records/25253104" aria-label="Zenodo: AdsorpQC">Zenodo</a></p>
+</article>
+<article class="sw-item">
+<h4 class="anchored">CatCert <span class="sw-version">v1.2.2</span></h4>
+<p>DFT surface slabs for heterogeneous catalysis.</p>
+<p class="sw-links"><a href="software/catcert/" aria-label="Details: CatCert">Details</a> · <a href="https://github.com/sircalch/catcert" aria-label="GitHub: CatCert">GitHub</a> · <a href="https://zenodo.org/records/24407720" aria-label="Zenodo: CatCert">Zenodo</a></p>
+</article>
+</div>
+<h3 class="sw-group anchored">Drug design and biomolecules</h3>
+<div class="sw-grid">
+<article class="sw-item">
+<h4 class="anchored">DockCert <span class="sw-version">v1.2.3</span></h4>
+<p>Validation and reproducibility in molecular docking.</p>
+<p class="sw-links"><a href="software/dockcert/" aria-label="Details: DockCert">Details</a> · <a href="https://github.com/sircalch/dockcert" aria-label="GitHub: DockCert">GitHub</a> · <a href="https://zenodo.org/records/25541043" aria-label="Zenodo: DockCert">Zenodo</a></p>
+</article>
+<article class="sw-item">
+<h4 class="anchored">QSARCert <span class="sw-version">v1.2.2</span></h4>
+<p>Validation of QSAR and molecular machine-learning models.</p>
+<p class="sw-links"><a href="software/qsarcert/" aria-label="Details: QSARCert">Details</a> · <a href="https://github.com/sircalch/qsarcert" aria-label="GitHub: QSARCert">GitHub</a> · <a href="https://zenodo.org/records/24407730" aria-label="Zenodo: QSARCert">Zenodo</a></p>
+</article>
+<article class="sw-item">
+<h4 class="anchored">AlphaCert <span class="sw-version">v1.1.2</span></h4>
+<p>Quality control of predicted protein structures.</p>
+<p class="sw-links"><a href="software/alphacert/" aria-label="Details: AlphaCert">Details</a> · <a href="https://github.com/sircalch/alphacert" aria-label="GitHub: AlphaCert">GitHub</a> · <a href="https://zenodo.org/records/24407718" aria-label="Zenodo: AlphaCert">Zenodo</a></p>
+</article>
+</div>
+<h3 class="sw-group anchored">Statistics</h3>
+<div class="sw-grid">
+<article class="sw-item">
+<h4 class="anchored">claimtestR <span class="sw-version">v0.1.2</span></h4>
+<p>Statistical claims written as executable tests, in R.</p>
+<p class="sw-links"><a href="software/claimtestr/" aria-label="Details: claimtestR">Details</a> · <a href="https://zenodo.org/records/21962719" aria-label="Zenodo: claimtestR">Zenodo</a></p>
+</article>
+</div>
+<p class="sw-note">Independent validation or peer review of these tools is not claimed. Each project page states what has been tested.</p>
+<details class="sw-registry">
+<summary>
+Full registry: versions, licenses and records
+</summary>
 <!-- Generated registry view. Do not edit manually. -->
 <div class="table-scroll">
 <table class="software-registry-table">
@@ -572,7 +479,7 @@ claimtestR
 AdsorpQC
 </th>
 <td>
-<code>v1.2.2</code>
+<code>v1.2.3</code>
 </td>
 <td>
 <code>—</code>
@@ -606,7 +513,7 @@ QMCert
 DockCert
 </th>
 <td>
-<code>v1.2.2</code>
+<code>v1.2.3</code>
 </td>
 <td>
 <code>—</code>
@@ -740,12 +647,7 @@ SpecCert
 </tbody>
 </table>
 </div>
-</section>
-<section id="what-each-project-includes" class="level2">
-<h2 class="anchored" data-anchor-id="what-each-project-includes">What each project includes</h2>
-<p>Software pages connect the project status, version, language, repository, documentation, license, tests, release history and citation information available for that project.</p>
-<p>The <a href="./archive.html">Archive</a> connects releases and persistent records, while <a href="./data.html">Open Science &amp; Data</a> explains how code, software and archives fit together.</p>
-<p>The portfolio will grow with new releases, documentation and citations as the projects develop.</p>
+</details>
 
 
 </section>
